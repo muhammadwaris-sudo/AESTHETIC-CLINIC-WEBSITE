@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-bg: #fcfcfa;
+  --color-bg-secondary: #f5f4f2;
+  --color-card: #ffffff;
+  --color-text: #141414;
+  --color-text-secondary: #666666;
+  --color-text-muted: #9a9a9a;
+  --color-border: #e8e5e2;
+  --color-gold: #c7a37a;
+  --color-gold-dark: #a67b5b;
+  --color-beige: #efe7de;
+  --color-gold-highlight: #d6b88a;
+  --color-gold-hover: #b98d5c;
+  --color-success: #2d8a5b;
+  --color-danger: #c84a4a;
+  --color-charcoal: #141414;
+
+  /* Radius */
+  --radius-button: 16px;
+  --radius-card: 28px;
+  --radius-image: 32px;
+  --radius-input: 18px;
+  --radius-container: 36px;
+
+  /* Shadows */
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.04);
+  --shadow-hover: 0 25px 60px rgba(0, 0, 0, 0.08);
+
+  /* Fonts */
+  --font-heading: var(--font-cormorant), serif;
+  --font-body: var(--font-inter), sans-serif;
+
+  /* Easing */
+  --ease-luxury: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Breakpoints (extending Tailwind defaults with project scale) */
+  --breakpoint-xs: 390px;
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1440px;
+  --breakpoint-3xl: 1600px;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+  }
+
+  ::selection {
+    background-color: var(--color-gold-highlight);
+    color: var(--color-text);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

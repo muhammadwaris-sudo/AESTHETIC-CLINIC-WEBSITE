@@ -1,0 +1,10 @@
+{
+  "name": "Lumière Aesthetic & Dermatology",
+  "short_name": "Lumière",
+  "description": "Luxury aesthetic and dermatology clinic.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fcfcfa",
+  "theme_color": "#c7a37a",
+  "icons": []
+}

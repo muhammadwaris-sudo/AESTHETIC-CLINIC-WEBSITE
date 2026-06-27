@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1125" viewBox="0 0 900 1125">
+  <defs>
+    <linearGradient id="g0" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d6b88a" />
+      <stop offset="100%" stop-color="#f3ece2" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1125" fill="url(#g0)" />
+  <circle cx="450" cy="472.5" r="126.00000000000001" fill="#ffffff" fill-opacity="0.35" />
+  <text x="50%" y="810" font-family="Georgia, serif" font-size="40.5" fill="#5a4a36" fill-opacity="0.7" text-anchor="middle">Lumière Patient</text>
+</svg>
